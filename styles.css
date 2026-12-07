@@ -361,3 +361,9 @@ body.menu-open .nav__burger{position:fixed;top:28px;right:28px;z-index:60;color:
 @media (max-width:1180px){.hero__img{object-position:42% 50%}}
 @media (max-width:600px){.hero__img{object-position:36% 50%}}
 @media (max-width:960px) and (min-width:601px){.carousel{max-width:none;aspect-ratio:4/3.4}}
+/* fixes 7 Dec */
+.quote__by em{color:rgba(255,255,255,.8)}
+.hero__copy h1{letter-spacing:-.02em!important}
+.nav__burger{color:#fff;-webkit-tap-highlight-color:transparent}
+.mmenu__close{position:absolute;top:20px;right:20px;width:44px;height:44px;border:0;border-radius:50%;background:var(--blush);color:var(--bronze);font:400 28px/1 inherit;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.mmenu__close{font-size:26px;font-weight:300;line-height:1}

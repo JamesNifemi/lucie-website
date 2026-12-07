@@ -55,6 +55,7 @@
 
 <!-- MOBILE MENU -->
 <div class="mmenu" id="mmenu" hidden>
+  <button class="mmenu__close" id="mclose" aria-label="Close menu">×</button>
   <a href="#story">About</a>
   <a href="#help">Classes</a>
   <a href="#consistency">Consistency</a>
@@ -237,6 +238,7 @@
 <script>
 const b=document.getElementById('burger'),m=document.getElementById('mmenu');
 b.addEventListener('click',()=>{const o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-open',o);});
+document.getElementById('mclose').addEventListener('click',()=>{m.hidden=true;b.setAttribute('aria-expanded',false);document.body.classList.remove('menu-open');});
 m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.hidden=true;b.setAttribute('aria-expanded',false);document.body.classList.remove('menu-open');}));
 const c=document.getElementById('carousel'),tr=c.querySelector('.carousel__track'),ds=c.querySelectorAll('.carousel__dots button');let i=0;
 const go=n=>{i=(n+ds.length)%ds.length;tr.style.transform=`translateX(-${i*100}%)`;ds.forEach((d,k)=>d.classList.toggle('is-on',k===i));};
